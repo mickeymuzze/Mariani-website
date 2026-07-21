@@ -17,6 +17,7 @@ function initMarquee() {
 
 function initHero() {
   const slides = [...document.querySelectorAll(".hero-slide")];
+  const copies = [...document.querySelectorAll(".hero-copy")];
   const dotsWrap = document.querySelector(".hero-dots");
   const prev = document.querySelector(".hero-prev");
   const next = document.querySelector(".hero-next");
@@ -38,9 +39,11 @@ function initHero() {
 
   function go(i) {
     slides[index].classList.remove("active");
+    copies[index]?.classList.remove("active");
     dots[index]?.classList.remove("active");
     index = (i + slides.length) % slides.length;
     slides[index].classList.add("active");
+    copies[index]?.classList.add("active");
     dots[index]?.classList.add("active");
     restart();
   }
