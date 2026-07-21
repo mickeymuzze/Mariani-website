@@ -1,0 +1,9 @@
+# Local / editor
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/
+
+# Unrelated internship docs (keep website-only in this repo)
+*.pdf
