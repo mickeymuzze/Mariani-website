@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Free Assessment Quiz | Mariani Migration Consultants</title>
+    <meta
+      name="description"
+      content="Answer a few questions to help us prepare your free migration assessment."
+    />
+    <link rel="icon" href="assets/images/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body class="flow-page">
+    <header class="flow-header">
+      <div class="container flow-header-inner">
+        <a class="logo" href="index.html" aria-label="Mariani Migration Consultants home">
+          <img src="assets/images/logo.png" alt="Mariani Migration Consultants" />
+        </a>
+        <a class="flow-back" href="index.html">← Back to home</a>
+      </div>
+    </header>
+
+    <main class="flow-main">
+      <div class="container flow-card">
+        <p class="eyebrow">Free Assessment</p>
+        <h1 class="flow-title">Tell us a little about you</h1>
+        <p class="flow-lead">
+          Answer a few quick questions so we can prepare for your free assessment.
+        </p>
+
+        <div class="quiz-progress" aria-hidden="true">
+          <div class="quiz-progress-bar" id="quiz-progress-bar"></div>
+        </div>
+        <p class="quiz-step-label" id="quiz-step-label">Step 1 of 7</p>
+
+        <form id="assessment-quiz" novalidate>
+          <fieldset class="quiz-step is-active" data-step="1">
+            <legend>What is your age group?</legend>
+            <label class="quiz-choice"><input type="radio" name="age" value="under-25" required /> Under 25</label>
+            <label class="quiz-choice"><input type="radio" name="age" value="25-34" /> 25–34</label>
+            <label class="quiz-choice"><input type="radio" name="age" value="35-44" /> 35–44</label>
+            <label class="quiz-choice"><input type="radio" name="age" value="45-plus" /> 45+</label>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="2" hidden>
+            <legend>What is your current occupation?</legend>
+            <input
+              class="quiz-input"
+              type="text"
+              name="occupation"
+              placeholder="e.g. Software Engineer, Nurse, Chef"
+              required
+            />
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="3" hidden>
+            <legend>What is your highest qualification?</legend>
+            <label class="quiz-choice"><input type="radio" name="qualification" value="high-school" required /> High school / secondary</label>
+            <label class="quiz-choice"><input type="radio" name="qualification" value="diploma" /> Diploma / trade certificate</label>
+            <label class="quiz-choice"><input type="radio" name="qualification" value="bachelor" /> Bachelor degree</label>
+            <label class="quiz-choice"><input type="radio" name="qualification" value="masters" /> Masters / PhD</label>
+            <label class="quiz-choice"><input type="radio" name="qualification" value="other" /> Other / none</label>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="4" hidden>
+            <legend>How many years of skilled employment experience do you have?</legend>
+            <label class="quiz-choice"><input type="radio" name="experience" value="0-1" required /> Less than 1 year</label>
+            <label class="quiz-choice"><input type="radio" name="experience" value="1-3" /> 1–3 years</label>
+            <label class="quiz-choice"><input type="radio" name="experience" value="3-5" /> 3–5 years</label>
+            <label class="quiz-choice"><input type="radio" name="experience" value="5-plus" /> 5+ years</label>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="5" hidden>
+            <legend>What is your English language ability?</legend>
+            <label class="quiz-choice"><input type="radio" name="english" value="competent" required /> Competent (or equivalent IELTS 6)</label>
+            <label class="quiz-choice"><input type="radio" name="english" value="proficient" /> Proficient (or equivalent IELTS 7)</label>
+            <label class="quiz-choice"><input type="radio" name="english" value="superior" /> Superior (or equivalent IELTS 8+)</label>
+            <label class="quiz-choice"><input type="radio" name="english" value="not-tested" /> Not tested yet</label>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="6" hidden>
+            <legend>Where are you currently located?</legend>
+            <label class="quiz-choice"><input type="radio" name="location" value="australia" required /> In Australia</label>
+            <label class="quiz-choice"><input type="radio" name="location" value="overseas" /> Overseas</label>
+            <label class="quiz-choice"><input type="radio" name="location" value="other" /> Prefer not to say</label>
+          </fieldset>
+
+          <fieldset class="quiz-step" data-step="7" hidden>
+            <legend>Which pathways are you interested in?</legend>
+            <p class="quiz-hint">Select all that apply</p>
+            <label class="quiz-choice"><input type="checkbox" name="pathway" value="independent" /> Independent (skilled) pathway</label>
+            <label class="quiz-choice"><input type="checkbox" name="pathway" value="nominated" /> State / territory nominated pathway</label>
+            <label class="quiz-choice"><input type="checkbox" name="pathway" value="employer" /> Employer-sponsored pathway</label>
+            <label class="quiz-choice"><input type="checkbox" name="pathway" value="unsure" /> Not sure yet</label>
+          </fieldset>
+
+          <p class="quiz-error" id="quiz-error" hidden>Please complete this step before continuing.</p>
+
+          <div class="quiz-actions">
+            <button class="btn btn-outline" type="button" id="quiz-back" hidden>Back</button>
+            <button class="btn btn-primary" type="button" id="quiz-next">Next</button>
+          </div>
+        </form>
+      </div>
+    </main>
+
+    <script src="js/assessment.js"></script>
+  </body>
+</html>
