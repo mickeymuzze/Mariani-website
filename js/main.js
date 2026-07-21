@@ -118,6 +118,16 @@ function initLangSwitcher() {
     option.addEventListener("click", (e) => {
       e.preventDefault();
       e.stopPropagation();
+
+      const page = option.getAttribute("data-page");
+      if (page) {
+        const current = window.location.pathname.split("/").pop() || "index.html";
+        if (page !== current) {
+          window.location.href = page;
+          return;
+        }
+      }
+
       const flag = option.getAttribute("data-flag");
       if (flag) flagImg.src = flag;
 
