@@ -4,6 +4,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initMarquee();
   initHero();
   initMobileNav();
+  initLangSwitcher();
   initFaq();
   initContactForm();
 });
@@ -84,6 +85,58 @@ function initMobileNav() {
         li.classList.toggle("open");
       }
     });
+  });
+}
+
+function initLangSwitcher() {
+  const switcher = document.querySelector(".lang-switcher");
+  const btn = switcher?.querySelector(".lang-btn");
+  const menu = switcher?.querySelector(".lang-menu");
+  const flagImg = switcher?.querySelector(".lang-flag");
+  if (!switcher || !btn || !menu || !flagImg) return;
+
+  function close() {
+    switcher.classList.remove("is-open");
+    btn.setAttribute("aria-expanded", "false");
+    menu.hidden = true;
+  }
+
+  function open() {
+    switcher.classList.add("is-open");
+    btn.setAttribute("aria-expanded", "true");
+    menu.hidden = false;
+  }
+
+  btn.addEventListener("click", (e) => {
+    e.preventDefault();
+    e.stopPropagation();
+    if (switcher.classList.contains("is-open")) close();
+    else open();
+  });
+
+  menu.querySelectorAll(".lang-option").forEach((option) => {
+    option.addEventListener("click", (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const flag = option.getAttribute("data-flag");
+      if (flag) flagImg.src = flag;
+
+      menu.querySelectorAll(".lang-option").forEach((item) => {
+        item.classList.remove("is-active");
+        item.setAttribute("aria-selected", "false");
+      });
+      option.classList.add("is-active");
+      option.setAttribute("aria-selected", "true");
+      close();
+    });
+  });
+
+  document.addEventListener("click", (e) => {
+    if (!switcher.contains(e.target)) close();
+  });
+
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") close();
   });
 }
 

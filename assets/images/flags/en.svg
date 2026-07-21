@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 40">
+  <rect width="60" height="40" fill="#00008B"/>
+  <!-- Union Jack canton -->
+  <g transform="scale(0.5)">
+    <rect width="60" height="40" fill="#012169"/>
+    <path d="M0,0 L60,40 M60,0 L0,40" stroke="#fff" stroke-width="8"/>
+    <path d="M0,0 L60,40 M60,0 L0,40" stroke="#C8102E" stroke-width="4"/>
+    <path d="M30,0 V40 M0,20 H60" stroke="#fff" stroke-width="12"/>
+    <path d="M30,0 V40 M0,20 H60" stroke="#C8102E" stroke-width="6"/>
+  </g>
+  <!-- Commonwealth Star (under canton) -->
+  <polygon fill="#fff" points="15,24 16.1,27.4 19.7,27.4 16.8,29.5 17.9,32.9 15,30.8 12.1,32.9 13.2,29.5 10.3,27.4 13.9,27.4"/>
+  <!-- Southern Cross -->
+  <polygon fill="#fff" points="42,8 42.7,10.1 45,10.1 43.15,11.4 43.85,13.5 42,12.2 40.15,13.5 40.85,11.4 39,10.1 41.3,10.1"/>
+  <polygon fill="#fff" points="48,14 48.9,16.7 51.8,16.7 49.45,18.4 50.35,21.1 48,19.4 45.65,21.1 46.55,18.4 44.2,16.7 47.1,16.7"/>
+  <polygon fill="#fff" points="50,24 50.7,26.1 53,26.1 51.15,27.4 51.85,29.5 50,28.2 48.15,29.5 48.85,27.4 47,26.1 49.3,26.1"/>
+  <polygon fill="#fff" points="42,28 42.9,30.7 45.8,30.7 43.45,32.4 44.35,35.1 42,33.4 39.65,35.1 40.55,32.4 38.2,30.7 41.1,30.7"/>
+  <polygon fill="#fff" points="45,19 45.45,20.4 47,20.4 45.75,21.25 46.2,22.65 45,21.8 43.8,22.65 44.25,21.25 43,20.4 44.55,20.4"/>
+</svg>
