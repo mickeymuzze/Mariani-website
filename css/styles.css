@@ -1418,3 +1418,271 @@ body.nav-open .nav-backdrop {
     width: min(100% - 1.5rem, var(--max));
   }
 }
+
+/* ——— Assessment quiz + booking flow ——— */
+.flow-page {
+  background: #f4f5f3;
+  min-height: 100vh;
+}
+
+.flow-header {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+}
+
+.flow-header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 84px;
+  gap: 1rem;
+}
+
+.flow-back {
+  font-family: var(--font-head);
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.flow-back:hover {
+  color: var(--black);
+}
+
+.flow-main {
+  padding: 2.5rem 0 4rem;
+}
+
+.flow-card {
+  max-width: 720px;
+  margin-inline: auto;
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  box-shadow: 0 8px 28px rgba(0, 0, 0, 0.05);
+}
+
+.flow-title {
+  font-family: var(--font-head);
+  font-size: clamp(1.5rem, 3vw, 2rem);
+  margin: 0.35rem 0 0.75rem;
+  color: var(--black);
+}
+
+.flow-lead {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+}
+
+.quiz-progress {
+  height: 6px;
+  background: #e8ebe4;
+  border-radius: 999px;
+  overflow: hidden;
+  margin-bottom: 0.65rem;
+}
+
+.quiz-progress-bar {
+  height: 100%;
+  width: 14%;
+  background: var(--green);
+  transition: width 0.25s ease;
+}
+
+.quiz-step-label {
+  margin: 0 0 1.25rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--muted);
+  font-family: var(--font-head);
+}
+
+.quiz-step {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  min-width: 0;
+}
+
+.quiz-step legend {
+  font-family: var(--font-head);
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: var(--black);
+  margin-bottom: 1rem;
+  padding: 0;
+}
+
+.quiz-hint {
+  margin: -0.5rem 0 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+}
+
+.quiz-choice {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  margin-bottom: 0.65rem;
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.quiz-choice:hover {
+  border-color: var(--green);
+  background: #f7faf5;
+}
+
+.quiz-choice:has(input:checked) {
+  border-color: var(--green);
+  background: #eef6ea;
+}
+
+.quiz-choice input {
+  accent-color: var(--green);
+}
+
+.quiz-input {
+  width: 100%;
+  padding: 0.9rem 1rem;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  font: inherit;
+  font-size: 1rem;
+}
+
+.quiz-input:focus {
+  outline: 2px solid var(--green);
+  outline-offset: 1px;
+}
+
+.quiz-error {
+  margin: 1rem 0 0;
+  color: #b42318;
+  font-size: 0.9rem;
+}
+
+.quiz-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.75rem;
+}
+
+.booking-wrap {
+  max-width: 920px;
+  margin-inline: auto;
+}
+
+.booking-heading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+}
+
+.booking-heading h1 {
+  margin: 0;
+  font-family: var(--font-head);
+  font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+  font-weight: 700;
+}
+
+.booking-icon {
+  width: 28px;
+  height: 28px;
+  color: var(--black);
+}
+
+.appointment-list {
+  background: var(--white);
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.appointment-item {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1.25rem;
+  padding: 1.35rem 1.5rem;
+  border-bottom: 1px solid #e5e5e5;
+}
+
+.appointment-item:last-child {
+  border-bottom: 0;
+}
+
+.appointment-copy {
+  min-width: 0;
+  flex: 1;
+}
+
+.appointment-copy h2 {
+  margin: 0 0 0.25rem;
+  font-family: var(--font-head);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--black);
+}
+
+.appointment-meta {
+  margin: 0 0 0.35rem;
+  font-size: 0.9rem;
+  color: var(--text);
+}
+
+.appointment-time {
+  margin: 0 0 0.5rem;
+  font-size: 0.95rem;
+  color: var(--text);
+}
+
+.appointment-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted);
+  line-height: 1.55;
+  max-width: 58ch;
+}
+
+.show-all {
+  margin-top: 0.45rem;
+  padding: 0;
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+
+.show-all:hover {
+  color: var(--black);
+}
+
+.appointment-book {
+  flex-shrink: 0;
+  min-width: 96px;
+  border-radius: 4px;
+  padding: 0.7rem 1.25rem;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+}
+
+@media (max-width: 700px) {
+  .appointment-item {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .appointment-book {
+    align-self: flex-start;
+  }
+}
