@@ -18,17 +18,7 @@
     <link rel="stylesheet" href="css/styles.css" />
   </head>
   <body>
-    <!-- Practice banner -->
-    <div
-      style="
-        background: #1a1a1a;
-        color: #fff;
-        text-align: center;
-        font-size: 0.75rem;
-        padding: 0.4rem 1rem;
-        font-family: Montserrat, sans-serif;
-      "
-    >
+    <div class="practice-banner">
       LOCAL PRACTICE CLONE — not the live site. Safe to edit and experiment.
     </div>
 
@@ -39,21 +29,6 @@
         <span>BOOK A FREE ASSESSMENT</span>
         <span>APPLY FOR YOUR VISA TODAY</span>
         <span>BOOK A FREE ASSESSMENT</span>
-      </div>
-    </div>
-
-    <!-- Utility -->
-    <div class="utility">
-      <div class="container utility-inner">
-        <div class="utility-left">
-          <a href="#login">Login</a>
-          <a href="#faq">FAQ’s</a>
-          <a href="#contact">Contact</a>
-        </div>
-        <a class="btn-book" href="#contact">
-          <img src="assets/images/icon-green.png" alt="" />
-          Book a consultation
-        </a>
       </div>
     </div>
 
@@ -68,85 +43,84 @@
           <span></span><span></span><span></span>
         </button>
 
-        <ul class="nav" id="main-nav">
-          <li>
-            <a href="#services">Visas <span class="caret">▾</span></a>
-            <div class="dropdown">
-              <div class="dropdown-group">
-                <strong>Visitor Visas</strong>
-                <a href="#">Visitor Visa</a>
+        <div class="header-right">
+          <ul class="nav" id="main-nav">
+            <li>
+              <a href="#services">Visas <span class="caret">▾</span></a>
+              <div class="dropdown">
+                <div class="dropdown-group">
+                  <strong>Visitor Visas</strong>
+                  <a href="#">Visitor Visa</a>
+                </div>
+                <div class="dropdown-group">
+                  <strong>Partner Visa</strong>
+                  <a href="#">Subclass 820/801 – Onshore Partner Visa</a>
+                  <a href="#">Subclass 309/100 – Offshore Partner Visa</a>
+                  <a href="#">Subclass 300 – Prospective Marriage Visa</a>
+                  <a href="#">Subclass 461 – NZ Citizen Family Relationship</a>
+                </div>
+                <div class="dropdown-group">
+                  <strong>Student Visas</strong>
+                  <a href="#">Subclass 500 – Student Visa</a>
+                  <a href="#">Subclass 485 – Temporary Graduate Visa</a>
+                </div>
+                <div class="dropdown-group">
+                  <strong>General Skilled Migration</strong>
+                  <a href="#">Subclass 189 – Skilled Independent</a>
+                  <a href="#">Subclass 190 – Skilled Nominated</a>
+                  <a href="#">Subclass 491 – Skilled Work Regional</a>
+                </div>
+                <div class="dropdown-group">
+                  <strong>Employer Sponsored Visas</strong>
+                  <a href="#">Subclass 482 – TSS Visa</a>
+                  <a href="#">Subclass 494 – SESR</a>
+                  <a href="#">Subclass 186 – ENS</a>
+                  <a href="#">Subclass 407 – Training Visa</a>
+                  <a href="#">Skills in Demand visa</a>
+                </div>
+                <div class="dropdown-group">
+                  <strong>Parent Visa</strong>
+                  <a href="#">Subclass 870 – Temporary Sponsored Parent</a>
+                  <a href="#">Subclass 173/143 – Contributory Parent</a>
+                  <a href="#">Subclass 103 – Permanent Parent</a>
+                </div>
               </div>
-              <div class="dropdown-group">
-                <strong>Partner Visa</strong>
-                <a href="#">Subclass 820/801 – Onshore Partner Visa</a>
-                <a href="#">Subclass 309/100 – Offshore Partner Visa</a>
-                <a href="#">Subclass 300 – Prospective Marriage Visa</a>
-                <a href="#">Subclass 461 – NZ Citizen Family Relationship</a>
+            </li>
+            <li>
+              <a href="#services">Business Clients <span class="caret">▾</span></a>
+              <div class="dropdown">
+                <div class="dropdown-group">
+                  <a href="#">Standard Business Sponsorship</a>
+                  <a href="#">Labour Agreements</a>
+                  <a href="#">Temporary Visa</a>
+                  <a href="#">Permanent Visas</a>
+                  <a href="#">Compliance</a>
+                  <a href="#">National Innovation Visa</a>
+                </div>
               </div>
-              <div class="dropdown-group">
-                <strong>Student Visas</strong>
-                <a href="#">Subclass 500 – Student Visa</a>
-                <a href="#">Subclass 485 – Temporary Graduate Visa</a>
+            </li>
+            <li>
+              <a href="#resources">Resources <span class="caret">▾</span></a>
+              <div class="dropdown">
+                <div class="dropdown-group">
+                  <a href="#">Blog &amp; News</a>
+                  <a href="#">Skilled Occupation List</a>
+                  <a href="#">Points calculator</a>
+                  <a href="#">ANZSCO dictionary – Coming Soon</a>
+                  <a href="#">Study Partner – Coming Soon</a>
+                  <a href="#">Settlement – Coming Soon</a>
+                  <a href="#">Refugee &amp; Asylum Seekers</a>
+                </div>
               </div>
-              <div class="dropdown-group">
-                <strong>General Skilled Migration</strong>
-                <a href="#">Subclass 189 – Skilled Independent</a>
-                <a href="#">Subclass 190 – Skilled Nominated</a>
-                <a href="#">Subclass 491 – Skilled Work Regional</a>
-              </div>
-              <div class="dropdown-group">
-                <strong>Employer Sponsored Visas</strong>
-                <a href="#">Subclass 482 – TSS Visa</a>
-                <a href="#">Subclass 494 – SESR</a>
-                <a href="#">Subclass 186 – ENS</a>
-                <a href="#">Subclass 407 – Training Visa</a>
-                <a href="#">Skills in Demand visa</a>
-              </div>
-              <div class="dropdown-group">
-                <strong>Parent Visa</strong>
-                <a href="#">Subclass 870 – Temporary Sponsored Parent</a>
-                <a href="#">Subclass 173/143 – Contributory Parent</a>
-                <a href="#">Subclass 103 – Permanent Parent</a>
-              </div>
-            </div>
-          </li>
-          <li>
-            <a href="#services">Business Clients <span class="caret">▾</span></a>
-            <div class="dropdown">
-              <div class="dropdown-group">
-                <a href="#">Standard Business Sponsorship</a>
-                <a href="#">Labour Agreements</a>
-                <a href="#">Temporary Visa</a>
-                <a href="#">Permanent Visas</a>
-                <a href="#">Compliance</a>
-                <a href="#">National Innovation Visa</a>
-              </div>
-            </div>
-          </li>
-          <li>
-            <a href="#resources">Resources <span class="caret">▾</span></a>
-            <div class="dropdown">
-              <div class="dropdown-group">
-                <a href="#">Blog &amp; News</a>
-                <a href="#">Skilled Occupation List</a>
-                <a href="#">Points calculator</a>
-                <a href="#">ANZSCO dictionary – Coming Soon</a>
-                <a href="#">Study Partner – Coming Soon</a>
-                <a href="#">Settlement – Coming Soon</a>
-                <a href="#">Refugee &amp; Asylum Seekers</a>
-              </div>
-            </div>
-          </li>
-          <li><a href="#about">About Us</a></li>
-          <li><a href="#contact">Contact Us</a></li>
-        </ul>
+            </li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#contact">Contact Us</a></li>
+          </ul>
 
-        <div class="socials desktop-only" aria-label="Social links">
-          <a href="#" aria-label="Facebook">f</a>
-          <a href="#" aria-label="Instagram">ig</a>
-          <a href="#" aria-label="YouTube">yt</a>
-          <a href="#" aria-label="TikTok">tt</a>
-          <a href="#" aria-label="LinkedIn">in</a>
+          <a class="btn-book" href="#contact">
+            <img src="assets/images/icon-green.png" alt="" />
+            Book a Consultation
+          </a>
         </div>
       </div>
     </header>
@@ -235,55 +209,87 @@
         <div class="section-head">
           <h2 class="section-title">Our Services</h2>
         </div>
-        <div class="services-grid">
-          <article class="service-card">
-            <img src="assets/images/service-employer.png" alt="" />
-            <h3>Employer Sponsored Visas</h3>
-            <p>Obtain temporary or permanent work permits to work in Australia.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-skilled.png" alt="" />
-            <h3>General Skilled Migration Visas</h3>
-            <p>Migrate to Australia based on your skills and qualifications.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-partner.png" alt="" />
-            <h3>Partner Visas</h3>
-            <p>Navigate the path to living and working in Australia with your partner.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-parents.png" alt="" />
-            <h3>Parent Visas</h3>
-            <p>
-              Explore parent visas for Australian citizens and permanent residents to bring
-              their parents to Australia.
-            </p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-temp.png" alt="" />
-            <h3>Other Temporary Visas</h3>
-            <p>
-              Support for student visas, working holiday visas, and short-term work visas.
-            </p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-citizenship.png" alt="" />
-            <h3>Australian Citizenship</h3>
-            <p>Expert guidance through every step of the citizenship application process.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-skills.png" alt="" />
-            <h3>Skills Assessment</h3>
-            <p>Evaluate your skills and qualifications against Australian requirements.</p>
-          </article>
-          <article class="service-card">
-            <img src="assets/images/service-compliance.png" alt="" />
-            <h3>Compliance</h3>
-            <p>
-              Ongoing support ensuring your business adheres to Australian migration
-              regulations.
-            </p>
-          </article>
+        <div class="services-layout">
+          <div class="services-col left">
+            <article class="service-item">
+              <img src="assets/images/service-employer.png" alt="" />
+              <div>
+                <h3>Employer Sponsored Visas</h3>
+                <p>Obtain temporary or permanent work permits to work in Australia.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/service-skilled.png" alt="" />
+              <div>
+                <h3>General Skilled Migration Visas</h3>
+                <p>Migrate to Australia based on your skills and qualifications.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/11.png" alt="" />
+              <div>
+                <h3>Partner Visas</h3>
+                <p>Navigate the path to living and working in Australia with your partner.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/service-parents.png" alt="" />
+              <div>
+                <h3>Parent Visas</h3>
+                <p>
+                  Explore a range of parent visas for Australian citizens and permanent
+                  residents to bring their parents to Australia.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="services-center">
+            <img
+              src="assets/images/services-center.png"
+              alt="Mariani Migration Consultants office"
+            />
+          </div>
+
+          <div class="services-col right">
+            <article class="service-item">
+              <img src="assets/images/33.png" alt="" />
+              <div>
+                <h3>Other Temporary Visas</h3>
+                <p>
+                  Discover our support for a variety of other temporary visas, such as
+                  student visas, working holiday visas, and short-term work visas.
+                </p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/service-citizenship.png" alt="" />
+              <div>
+                <h3>Australian Citizenship</h3>
+                <p>
+                  Achieve your dream of Australian citizenship with our expert guidance,
+                  assisting you through every step of the application process.
+                </p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/service-skills.png" alt="" />
+              <div>
+                <h3>Skills Assessment</h3>
+                <p>Evaluate your skills and qualifications against Australian requirements.</p>
+              </div>
+            </article>
+            <article class="service-item">
+              <img src="assets/images/service-compliance.png" alt="" />
+              <div>
+                <h3>Compliance</h3>
+                <p>
+                  Provide ongoing support and ensuring your business adheres to Australian
+                  migration regulations.
+                </p>
+              </div>
+            </article>
+          </div>
         </div>
       </div>
     </section>
@@ -291,21 +297,30 @@
     <!-- How it works -->
     <section class="section steps">
       <div class="container">
-        <p class="eyebrow">How it works</p>
+        <p class="eyebrow" style="color: var(--green-dark); font-weight: 600">How it works</p>
         <h2 class="section-title">Ready To Apply For Your Visa In 3 Easy Steps?</h2>
         <div class="steps-grid">
           <div class="step">
-            <div class="step-num">01</div>
+            <div class="step-icon">
+              <img src="assets/images/step-1.png" alt="" />
+              <span class="step-num">01</span>
+            </div>
             <h3>Initial Consultation</h3>
             <p>Book a Consult or Contact us</p>
           </div>
           <div class="step">
-            <div class="step-num">02</div>
+            <div class="step-icon">
+              <img src="assets/images/step-2.png" alt="" />
+              <span class="step-num">02</span>
+            </div>
             <h3>Personalised Roadmap</h3>
             <p>Receive advice or a Migration Strategy and personalised roadmap</p>
           </div>
           <div class="step">
-            <div class="step-num">03</div>
+            <div class="step-icon">
+              <img src="assets/images/step-3.png" alt="" />
+              <span class="step-num">03</span>
+            </div>
             <h3>Seamless Application Process</h3>
             <p>
               Allow us to provide services for a seamless application process or choose to
@@ -316,41 +331,38 @@
       </div>
     </section>
 
-    <!-- CTA -->
-    <section class="cta-band">
+    <!-- CTA + Visa lists -->
+    <section class="section" id="resources" style="padding-top: 2rem">
       <div class="container">
-        <h2>Take The First Step Towards Your Australian Dream</h2>
-        <p>
-          Discuss your eligibility and explore your options with a dedicated migration
-          expert.
-        </p>
-        <a class="btn btn-primary" href="#contact">Book a Consultation</a>
-      </div>
-    </section>
-
-    <!-- Visa lists -->
-    <section class="section" id="resources">
-      <div class="container visa-lists">
-        <div class="visa-col">
-          <h3>Employer Sponsored Visas</h3>
-          <ul>
-            <li>Subclass 482 – TSS Visa</li>
-            <li>Subclass 494 – Skilled Employer Sponsored Regional (Provisional) Visa</li>
-            <li>Subclass 186 – ENS</li>
-            <li>Subclass 407 – Training Visa</li>
-          </ul>
+        <div class="cta-band" style="padding: 0 0 2rem">
+          <h2>Take The First Step Towards Your Australian Dream</h2>
+          <p>
+            Discuss your eligibility and explore your options with a dedicated migration
+            expert.
+          </p>
         </div>
-        <div class="visa-col">
-          <h3>General Skilled Migration</h3>
-          <ul>
-            <li>Subclass 189 – Skilled Independent Visa</li>
-            <li>Subclass 190 – Skilled Nominated Visa</li>
-            <li>Subclass 491 – Skilled Work Regional (Provisional) Visa</li>
-            <li>Subclass 191 – Permanent Residence Skilled Regional Visa</li>
-          </ul>
-          <div style="margin-top: 1.5rem">
-            <a class="btn btn-primary" href="#contact">Am I Eligible?</a>
+        <div class="visa-lists">
+          <div class="visa-col">
+            <h3>Employer Sponsored Visas</h3>
+            <ul>
+              <li>Subclass 482 – TSS Visa</li>
+              <li>Subclass 494 – Skilled Employer Sponsored Regional (Provisional) Visa</li>
+              <li>Subclass 186 – ENS</li>
+              <li>Subclass 407 – Training Visa</li>
+            </ul>
           </div>
+          <div class="visa-col">
+            <h3>General Skilled Migration</h3>
+            <ul>
+              <li>Subclass 189 – Skilled Independent Visa</li>
+              <li>Subclass 190 – Skilled Nominated Visa</li>
+              <li>Subclass 491 – Skilled Work Regional (Provisional) Visa</li>
+              <li>Subclass 191 – Permanent Residence Skilled Regional Visa</li>
+            </ul>
+          </div>
+        </div>
+        <div class="visa-cta">
+          <a class="btn btn-primary" href="#contact">Am I Eligible?</a>
         </div>
       </div>
     </section>
